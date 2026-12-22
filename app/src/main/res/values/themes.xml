@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+    <!-- 这个名字必须和 Manifest 里的 android:theme 一致 -->
+    <style
+        name="Theme.Webrecorder"
+        parent="android:Theme.Material.Light.NoActionBar"
+    >
+        <!-- Edge-to-edge support -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

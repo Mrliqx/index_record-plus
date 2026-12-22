@@ -1,0 +1,685 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+    <string name="app_name">Index Record</string>
+    <string
+        name="app_description"
+    >Record browsing content from Zhihu, Douban, X, Threads, Reddit, and Baidu Tieba</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="common_back">Back</string>
+    <string name="common_close">Close</string>
+    <string name="common_confirm">OK</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_next">Next</string>
+    <string name="common_clear">Clear</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_retrying">Retrying…</string>
+    <string name="common_loading">Loading…</string>
+    <string name="common_no_data">No data</string>
+    <string name="common_unknown_author">Unknown Author</string>
+    <string name="common_unknown_time">Unknown Time</string>
+    <string name="common_unknown_platform">Unknown Platform</string>
+    <string name="common_unknown_type">Unknown Type</string>
+    <string name="common_author_prefix">Author: </string>
+    <string name="common_expand">Expand</string>
+    <string name="common_collapse">Collapse</string>
+    <string name="untitled">Untitled</string>
+    <string name="untitled_record">Untitled Record</string>
+
+    <!-- Home & Search & Filter -->
+    <string name="search_placeholder">Search images and records...</string>
+    <string name="search_semantic_toggle">Semantic</string>
+    <string name="search_filter_platform">Platform</string>
+    <string name="search_filter_source">Sources</string>
+    <string name="search_filter_source_count">Sources (%1$d/%2$d)</string>
+    <string name="search_history_title">Search History</string>
+    <string name="search_history_clear">Clear</string>
+    <string name="search_history_remove">Remove history</string>
+    <string
+        name="search_idle_hint"
+    >Hybrid exact FTS5, image OCR, and semantic/visual vector search</string>
+    <string name="search_ocr_snippet_label">Image OCR</string>
+    <string name="search_source_text_exact">Text Match</string>
+    <string name="search_source_ocr_exact">Image OCR</string>
+    <string name="search_source_text_semantic">Text Semantic</string>
+    <string name="search_source_image_visual">Image Visual</string>
+    <string
+        name="search_visual_matched_image_hint"
+    >Visual content matches search semantics</string>
+    <string name="search_visual_similarity_label">· Match %1$d%%</string>
+    <string
+        name="search_text_semantic_hint"
+    >Content semantics match search intent</string>
+    <string
+        name="search_index_stage_loading_model"
+    >Loading embedding model…</string>
+    <string name="search_index_stage_paused">Indexing paused</string>
+    <string name="search_index_stage_scanning">Scanning records…</string>
+    <string name="search_index_stage_text">Embedding text…</string>
+    <string name="search_index_stage_image">Indexing images &amp; OCR…</string>
+    <string name="search_index_stage_pending">Pending index tasks</string>
+    <string name="search_index_stage_ready">Index ready</string>
+    <string
+        name="search_index_counts"
+    >Pending %1$d (Text %2$d · Images %3$d)</string>
+    <string name="search_index_pause">Pause indexing</string>
+    <string name="search_index_resume">Resume indexing</string>
+    <string name="search_index_start_manual">Start indexing</string>
+    <string name="search_index_recheck">Retry failed</string>
+    <string name="search_index_retry_count">Retry failed (%1$d)</string>
+    <string name="search_clear_image_cache">Clear image cache (%1$s)</string>
+    <string name="search_progress_title">Indexing Progress</string>
+    <string name="search_progress_ready_short">Ready</string>
+    <string name="search_progress_paused_short">Paused %1$d%%</string>
+    <string name="search_progress_waiting_short">Pending %1$d%%</string>
+    <string name="search_pipeline_text_semantic">Text Semantic</string>
+    <string
+        name="search_pipeline_image_download"
+    >Image Download &amp; OCR</string>
+    <string name="search_pipeline_image_semantic">Image Semantic</string>
+    <string name="search_pipeline_running">Running inference…</string>
+    <string
+        name="search_pipeline_downloading_ocr"
+    >Downloading &amp; running OCR…</string>
+    <string
+        name="search_pipeline_waiting_text"
+    >Waiting for text semantic to finish</string>
+    <string
+        name="search_pipeline_waiting_download"
+    >Waiting for image download</string>
+    <string name="search_pipeline_queued">Queued</string>
+    <string name="search_pipeline_paused">Paused</string>
+    <string name="search_pipeline_auto_off">Auto-index is off</string>
+    <string name="search_pipeline_waiting_charging">Waiting for charger</string>
+    <string name="search_pipeline_image_auto_off">Auto download &amp; OCR is off</string>
+    <string name="search_pipeline_waiting_wifi">Waiting for Wi-Fi</string>
+    <string name="search_pipeline_running_backend">Running on %1$s…</string>
+    <string name="search_pipeline_waiting_screen_off">Waiting for screen off</string>
+    <string name="search_pipeline_waiting_screen_off_charging">Waiting for screen off &amp; charger</string>
+    <string name="search_pipeline_waiting_screen_off_wifi">Waiting for screen off &amp; Wi-Fi</string>
+    <string name="search_screen_off_channel_name">Screen-off indexing</string>
+    <string name="search_screen_off_service_title">Index Record is indexing while screen is off</string>
+    <string name="search_screen_off_service_desc">Stops automatically when screen turns on or finished</string>
+    <string name="search_pipeline_done">Done</string>
+    <string name="search_pipeline_ocr_count">OCR %1$d/%2$d</string>
+    <string name="search_pipeline_pending_only">Pending %1$d</string>
+    <string
+        name="search_pipeline_pending_failed"
+    >Pending %1$d · Failed %2$d</string>
+    <string name="search_pipeline_need_model">Model download required</string>
+    <string name="search_progress_model_needed_short">Exact ready</string>
+    <string
+        name="search_model_section_title"
+    >Semantic Model (EmbeddingGemma 2)</string>
+    <string
+        name="search_model_not_downloaded"
+    >Not downloaded (~%1$s). Text Match and Image OCR still work without it; download to enable semantic &amp; visual search.</string>
+    <string
+        name="search_model_downloading"
+    >Downloading model (%1$s / %2$s)</string>
+    <string name="search_model_paused">Download paused (%1$s / %2$s)</string>
+    <string
+        name="search_model_verifying"
+    >Verifying integrity (SHA-256)…</string>
+    <string name="search_model_ready">Ready (%1$s)</string>
+    <string name="search_model_download_btn">Download Model</string>
+    <string name="search_model_resume_btn">Resume</string>
+    <string name="search_model_pause_btn">Pause</string>
+    <string name="search_model_cancel_btn">Cancel</string>
+    <string name="search_model_delete_btn">Delete Model</string>
+    <string name="search_model_retry_btn">Retry Download</string>
+    <string
+        name="search_model_required_error"
+    >Semantic model is not downloaded yet. Download the model or enable Text Match / Image OCR in Sources.</string>
+    <string
+        name="home_empty_prompt"
+    >No records yet, browse your social feeds!</string>
+    <string name="home_empty_search">No matching records found</string>
+    <string name="filter_title">Filters</string>
+    <string name="filter_time">Time</string>
+    <string name="filter_start_time">Start Time</string>
+    <string name="filter_end_time">End Time</string>
+    <string name="filter_time_start">Start: %1$s</string>
+    <string name="filter_time_end">End: %1$s</string>
+    <string name="filter_time_unlimited">Any</string>
+    <string name="filter_type">Type</string>
+    <string name="filter_platform">Platform</string>
+    <string name="filter_select_platform_first">Please select a platform first</string>
+    <string name="filter_clear">Clear</string>
+    <string name="filter_apply">Apply</string>
+    <string name="filter_select_all">Select All</string>
+    <string name="filter_select_invert">Invert</string>
+    <string name="filter_select_reset">Reset</string>
+    <string name="filter_open">Open Filters</string>
+    <string name="filter_close">Close Filters</string>
+    <string name="sync_hint_loaded">Loaded %1$d items</string>
+    <string name="sync_hint_empty">No new content received</string>
+    <string
+        name="sync_retry_pending"
+    >Pending retry: %1$d raw items retained</string>
+    <string name="sync_retry_dismiss">Dismiss and ignore these items</string>
+    <string
+        name="sync_completed"
+    >Sync complete: %1$d items loaded in this round</string>
+    <string
+        name="sync_in_progress_with_pending"
+    >Syncing: %1$d remaining · %2$d items loaded</string>
+    <string
+        name="sync_waiting_process"
+    >Processing: %1$d remaining · %2$d items loaded</string>
+    <string
+        name="sync_in_progress_waiting_more"
+    >Syncing: %1$d items loaded · waiting for more…</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_monet_dynamic_color">Monet Dynamic Color</string>
+    <string
+        name="settings_monet_dynamic_color_desc"
+    >Use system wallpaper colors; disables manual theme color selection</string>
+    <string name="settings_theme_color">Theme Color</string>
+    <string name="settings_theme_color_index_blue">Index Blue</string>
+    <string name="settings_theme_color_index_green">Index Green</string>
+    <string name="settings_theme_color_pink">Pink</string>
+    <string name="settings_theme_color_blue">Blue</string>
+    <string name="settings_theme_color_purple">Purple</string>
+    <string name="settings_theme_color_orange">Orange</string>
+    <string name="settings_theme_color_mint_green">Mint Green</string>
+    <string name="settings_theme_color_cyan">Cyan</string>
+    <string name="settings_theme_color_ice_blue">Ice Blue</string>
+    <string name="settings_app_icon">App Icon</string>
+    <string name="settings_app_icon_christmas_sphynx">Christmas Sphynx</string>
+    <string name="settings_app_icon_classic">Classic Habit</string>
+    <string name="settings_app_icon_nt22r_dress">Royal Gown</string>
+    <string name="settings_app_icon_komoe_pajamas">Bunny Pajamas</string>
+    <string name="settings_app_icon_new_year_kimono">New Year Kimono</string>
+    <string name="settings_app_icon_ot09_cheerleader">Daihaseisai</string>
+    <string name="settings_app_icon_hint">The launcher icon usually updates within 1–3 seconds after returning to the home screen.</string>
+    <string name="settings_app_icon_applied">App icon updated</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">System Default</string>
+    <string name="settings_language_zh_cn">简体中文</string>
+    <string name="settings_language_zh_tw">繁體中文</string>
+    <string name="settings_language_en">English</string>
+    <string
+        name="settings_collapse_multiple"
+    >Collapse multiple items by default</string>
+    <string name="settings_section_stats">Statistics</string>
+    <string
+        name="settings_include_replies_stats"
+    >Include replies and comments</string>
+    <string
+        name="settings_include_replies_stats_desc"
+    >Count replies and comments in local records, word counts, distribution, and streaks.</string>
+    <string name="settings_section_record">Recording</string>
+    <string name="settings_root_mode">Root mode</string>
+    <string name="settings_root_mode_desc">Pull data faster when enabled</string>
+    <string name="settings_root_mode_denied_title">Cannot enable Root mode</string>
+    <string name="settings_root_mode_denied_message">Root permission was not granted. Authorize this app in Magisk, KernelSU, or APatch and try again.</string>
+    <string name="settings_tweet_record_mode">Tweet recording mode</string>
+    <string name="settings_weibo_record_mode">Weibo recording mode</string>
+    <string name="settings_threads_record_mode">Threads recording mode</string>
+    <string name="settings_bluesky_record_mode">Bluesky recording mode</string>
+    <string name="settings_reddit_record_mode">Reddit recording mode</string>
+    <string name="settings_mode_push">Push</string>
+    <string name="settings_mode_read">Read</string>
+    <string
+        name="settings_section_appearance_desc"
+    >Theme, language, collapse multiple items</string>
+    <string
+        name="settings_section_stats_desc"
+    >Scope, chart metric, and week start</string>
+    <string name="settings_stats_chart_metric">Chart Metric</string>
+    <string name="settings_stats_metric_count">Item Count</string>
+    <string name="settings_stats_metric_words">Word Count</string>
+    <string name="settings_stats_metric_avg_words">Avg Words / Item</string>
+    <string name="settings_stats_week_start">Start of Week</string>
+    <string name="settings_stats_week_start_sunday">Sunday</string>
+    <string name="settings_stats_week_start_monday">Monday</string>
+    <string
+        name="settings_section_record_desc"
+    >Recording modes by platform</string>
+    <string name="settings_section_search">Search</string>
+    <string
+        name="settings_section_search_desc"
+    >Search indexing and image search cache</string>
+    <string name="settings_search_auto_index">Auto-index</string>
+    <string name="settings_search_auto_index_off">Off</string>
+    <string name="settings_search_auto_index_on">On</string>
+    <string name="settings_search_auto_index_charging_only">Charging only</string>
+    <string name="settings_search_auto_index_screen_off_only">Screen off only</string>
+    <string name="settings_search_auto_index_screen_off_charging">Screen off &amp; charging</string>
+    <string
+        name="settings_search_image_auto_index"
+    >Auto image download &amp; OCR</string>
+    <string name="settings_search_image_auto_index_off">Off</string>
+    <string name="settings_search_image_auto_index_on">On</string>
+    <string name="settings_search_image_auto_index_wifi_only">Wi-Fi only</string>
+    <string name="settings_search_image_auto_index_screen_off_wifi">Screen off &amp; Wi-Fi</string>
+    <string name="settings_search_backend">Inference backend</string>
+    <string name="settings_search_backend_auto">Auto</string>
+    <string name="settings_search_backend_auto_with_backend">Auto (%1$s)</string>
+    <string name="settings_search_backend_cpu_only">CPU only</string>
+    <string
+        name="settings_search_image_cache_limit"
+    >Image search cache limit</string>
+    <string name="settings_search_image_cache_unlimited">Unlimited</string>
+    <string
+        name="settings_search_remember_filters"
+    >Remember last search filters</string>
+    <string
+        name="settings_search_remember_filters_desc"
+    >Remembers selected platforms, types, and search sources on the Search screen.</string>
+    <string name="settings_search_result_limit">Max results per search</string>
+    <string name="settings_search_result_limit_value">%1$d items</string>
+
+    <!-- LSPosed Card -->
+    <string name="lsposed_active">%1$s Active</string>
+    <string name="lsposed_inactive">LSPosed module inactive</string>
+    <string name="lsposed_checking">Checking module status...</string>
+    <string name="lsposed_active_scopes">%1$d active scopes%2$s</string>
+    <string
+        name="lsposed_inactive_tip"
+    >Please enable module and select target apps in LSPosed Manager</string>
+    <string
+        name="lsposed_connecting"
+    >Connecting to framework service...</string>
+    <string name="lsposed_expand_scopes">Expand scopes</string>
+    <string name="lsposed_collapse_scopes">Collapse scopes</string>
+    <string name="lsposed_status_activated">Active</string>
+    <string name="lsposed_status_unactivated">Inactive</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_loading">Loading statistics…</string>
+    <string name="stats_loading_content_desc">Loading statistics</string>
+    <string
+        name="stats_reloading_with_previous"
+    >Reloading statistics, displaying previous result…</string>
+    <string
+        name="stats_error_previous_hint"
+    >Displaying previous successful statistics; may not be up to date.</string>
+    <string
+        name="stats_error_no_stats_hint"
+    >Statistics not yet loaded; numbers and charts are hidden.</string>
+    <string
+        name="stats_auto_recover_hint"
+    >You can retry manually; it will auto-recover on local data update.</string>
+    <string name="stats_retry_button">Retry Loading Statistics</string>
+    <string
+        name="stats_scope_with_replies"
+    >Scope: Primary content and read replies/comments. Counted per reading time and snapshot; repeated readings are counted.</string>
+    <string
+        name="stats_scope_main_only"
+    >Scope: Primary content only, excluding replies and comments. Counted per reading time and snapshot; repeated readings are counted.</string>
+    <string name="stats_scope_info_desc">Statistics scope info</string>
+    <string name="stats_scope_dialog_title">Statistics Scope</string>
+    <string
+        name="stats_scope_platforms_title"
+    >Included Entry Types by Platform</string>
+    <string name="stats_scope_platform_item">%1$s: %2$s</string>
+    <string name="stats_scope_type_separator">, </string>
+    <string name="stats_today_reading">Today\'s Reading</string>
+    <string name="stats_checked_in">Checked in</string>
+    <string name="stats_pending_read">Pending</string>
+    <string name="stats_word_count">Words Read</string>
+    <string name="stats_unit_words">" words"</string>
+    <string name="stats_record_count">Records Read</string>
+    <string name="stats_unit_records">" items"</string>
+    <string name="stats_total_records">Total Records</string>
+    <string name="stats_total_words">Total Words</string>
+    <string name="stats_current_streak">Current Streak</string>
+    <string name="stats_longest_streak">Longest Streak</string>
+    <string name="stats_unit_days">" days"</string>
+    <string
+        name="stats_heatmap_title"
+    >Reading Heatmap (Last %1$d Weeks)</string>
+    <string name="stats_heatmap_content_desc">Heatmap</string>
+    <string name="stats_distribution_records">Record Distribution</string>
+    <string
+        name="stats_distribution_records_content_desc"
+    >Record distribution</string>
+    <string name="stats_distribution_total">Total %1$d items</string>
+    <string name="stats_distribution_total_words">Total %1$s words</string>
+    <string name="stats_distribution_avg_words">Avg %1$s words/item</string>
+    <string name="stats_distribution_time">Hourly Distribution</string>
+    <string
+        name="stats_distribution_time_content_desc"
+    >Hourly distribution</string>
+    <string
+        name="stats_chart_no_record_period"
+    >No reading records during this period</string>
+    <string name="stats_range_all">All</string>
+    <string name="stats_range_year">Past Year</string>
+    <string name="stats_range_month">Past Month</string>
+    <string name="stats_range_week">Past Week</string>
+    <string name="stats_range_12_weeks">Past 12 Weeks</string>
+    <string name="stats_other_app">Other</string>
+    <string name="stats_chart_count_format">%1$s: %2$d items (%3$s%%)</string>
+    <string name="stats_chart_words_format">%1$s: %2$s words (%3$s%%)</string>
+    <string name="stats_chart_avg_words_format">%1$s: %2$s words/item (%3$d items)</string>
+    <string name="stats_chart_bar_total_format">%1$s · Total %2$d items</string>
+    <string name="stats_chart_bar_total_words_format">%1$s · Total %2$s words</string>
+    <string name="stats_chart_bar_avg_words_format">%1$s · Avg %2$s words/item (%3$d items)</string>
+    <string name="stats_peak_hour_format">%1$02d:00 - %2$02d:59 (Peak %3$d items)</string>
+    <string name="stats_peak_hour_words_format">%1$02d:00 - %2$02d:59 (Peak %3$s words)</string>
+    <string name="stats_peak_hour_avg_words_format">%1$02d:00 - %2$02d:59 (Top avg %3$s words/item)</string>
+    <string name="stats_peak_hour_none">No peak hour yet</string>
+
+    <!-- Details -->
+    <string name="detail_reading_local">Reading local records…</string>
+    <string
+        name="detail_local_recorded_count"
+    >Recorded %1$d items locally</string>
+    <string name="detail_history_btn">History</string>
+    <string
+        name="detail_history_desc"
+    >View historical snapshots of this record</string>
+    <string name="detail_history_title">Historical Snapshots</string>
+    <string name="detail_history_diff_title">Snapshot Diff · Old → New</string>
+    <string name="detail_history_only_diff">Diff only</string>
+    <string name="detail_history_show_all">Show all</string>
+    <string
+        name="detail_history_no_content"
+    >No body cached in this snapshot</string>
+    <string
+        name="detail_history_content_same"
+    >Body identical to current version</string>
+    <string name="detail_history_snapshot_time">Snapshot time: %1$s</string>
+    <string name="detail_history_restore">Restore this snapshot</string>
+    <string
+        name="detail_comments_more_uncollected"
+    >More replies exist on platform but not collected</string>
+    <string name="detail_comments_sort_engagement">By Engagement</string>
+    <string name="detail_comments_sort_latest">Latest</string>
+    <string name="detail_comments_sort_agree">By Upvotes</string>
+    <string
+        name="detail_comments_orphan_no_parent"
+    >Orphaned branch · Parent not recorded</string>
+    <string
+        name="detail_comments_orphan_missing_parent"
+    >Orphaned branch · Missing parent: %1$s</string>
+    <string
+        name="detail_comments_orphan_invalid"
+    >Orphaned branch · Invalid parent relation</string>
+    <string name="detail_question_title">Question Details</string>
+    <string name="detail_question_no_title">(Title not cached)</string>
+    <string
+        name="detail_question_no_excerpt"
+    >(Question details not cached)</string>
+    <string name="detail_question_answers">Answers (%1$d)</string>
+    <string
+        name="detail_question_answer_not_cached"
+    >Answer not cached, unable to expand</string>
+    <string name="detail_tieba_first_floor">Floor 1 · OP</string>
+    <string name="detail_tieba_floor_num">Floor %1$d</string>
+    <string name="detail_tieba_floor_unrecorded">Floor unrecorded</string>
+    <string name="detail_tieba_subfloor_owner">Sub-floor · Floor Host</string>
+    <string name="detail_tieba_subfloor_reply">Sub-floor reply</string>
+    <string name="detail_tieba_main_post">Tieba · Main Post</string>
+    <string name="detail_tieba_subfloor_detail">Tieba · Sub-floor Reply</string>
+    <string name="detail_tieba_floor_detail">Tieba · Floor Details</string>
+    <string name="detail_tieba_body_unrecorded">Body not recorded</string>
+    <string name="detail_tieba_reply_to">Reply to %1$s</string>
+    <string
+        name="detail_tieba_view_all_replies"
+    >View all recorded replies</string>
+    <string
+        name="detail_subject_empty_title"
+    >No reviews or discussions yet</string>
+    <string
+        name="detail_subject_empty_desc"
+    >Browse reviews or discussions for this subject in the Douban app to archive them</string>
+    <string name="detail_subject_rating">Douban Rating</string>
+    <string name="detail_subject_rating_count">%1$.1f ratings</string>
+
+    <!-- Platform and Type UI labels -->
+    <string name="platform_zhihu">Zhihu</string>
+    <string name="platform_douban">Douban</string>
+    <string name="platform_tieba">Tieba</string>
+    <string name="platform_twitter">X</string>
+    <string name="platform_threads">Threads</string>
+    <string name="platform_bluesky">Bluesky</string>
+    <string name="platform_nga">NGA</string>
+    <string name="platform_bilibili">Bilibili</string>
+    <string name="type_video">Video</string>
+    <string name="type_opus">Opus post</string>
+    <string name="platform_netease">NetEase Cloud Music</string>
+    <string name="platform_xiaohongshu">Xiaohongshu</string>
+    <string name="platform_stage1st">Stage1st</string>
+    <string name="type_song">Song</string>
+    <string name="type_playlist">Playlist</string>
+    <string name="type_album">Album</string>
+    <string name="type_program">Podcast</string>
+    <string name="type_image_note">Image note</string>
+    <string name="type_video_note">Video note</string>
+    <string name="platform_reddit">Reddit</string>
+    <string name="platform_weibo">Weibo</string>
+    <string name="platform_weibo_intl">Weibo International</string>
+    <string name="platform_coolapk">Coolapk</string>
+    <string name="platform_hupu">Hupu</string>
+    <string name="platform_xiaoheihe">Xiaoheihe</string>
+
+    <string name="type_question">Question</string>
+    <string name="type_answer">Answer</string>
+    <string name="type_article">Article</string>
+    <string name="type_pin">Thought</string>
+    <string name="type_comment">Comment</string>
+    <string name="type_lou">Main Post</string>
+    <string name="type_thread">Thread</string>
+    <string name="type_floor">Floor</string>
+    <string name="type_topic">Topic</string>
+    <string name="type_post">Post</string>
+    <string name="type_review">Review</string>
+    <string name="type_interest">Short Review</string>
+    <string name="type_subject">Subject</string>
+    <string name="type_note">Note</string>
+    <string name="type_tweet">Tweet</string>
+    <string name="type_status">Weibo</string>
+    <string name="type_subfloor">Sub-floor</string>
+    <string name="type_reply">Reply</string>
+
+    <string name="settings_check_update">Check for updates</string>
+    <string name="settings_check_update_desc">Current version %1$s</string>
+    <string name="settings_checking_update">Checking for updates…</string>
+    <string name="update_up_to_date">You are up to date</string>
+    <string name="update_check_failed">Update check failed: %1$s</string>
+    <string name="update_available_title">New version %1$s</string>
+    <string name="update_no_changelog">No release notes</string>
+    <string name="update_manual">Manual</string>
+    <string name="update_auto">Auto</string>
+    <string name="update_skip_version">Skip</string>
+    <string
+        name="update_install_permission_required"
+    >Please allow installing unknown apps first</string>
+    <string name="update_download_failed">Download failed: %1$s</string>
+    <string name="settings_auto_update">Auto check for updates</string>
+    <string name="update_freq_every_launch">Every launch</string>
+    <string name="update_freq_daily">Daily</string>
+    <string name="update_freq_weekly">Weekly</string>
+    <string name="update_freq_off">Off</string>
+    <string name="update_downloading">Downloading…</string>
+    <string name="settings_section_update">Update</string>
+    <string
+        name="settings_section_update_desc"
+    >Auto-check frequency &amp; proxy</string>
+    <string name="settings_use_github_proxy">Use GitHub proxy</string>
+    <string name="settings_section_data">Data</string>
+    <string
+        name="settings_section_data_desc"
+    >Export, import &amp; incremental merge</string>
+    <string name="settings_section_nas">NAS Companion</string>
+    <string
+        name="settings_section_nas_desc"
+    >Remote archive, media proxy &amp; hybrid search</string>
+    <string name="data_overview_title">Local database</string>
+    <string name="data_overview_counts">%1$d records · %2$d snapshots</string>
+    <string
+        name="data_overview_pending_raw"
+    >%1$d pending raw items (pull to refresh on Home before exporting)</string>
+    <string name="data_overview_loading">Loading database summary…</string>
+    <string name="data_export_title">Export database</string>
+    <string
+        name="data_export_desc"
+    >Export as a zip file for archiving</string>
+    <string name="data_exporting">Exporting backup…</string>
+    <string name="data_export_saving_file">Writing to selected file…</string>
+    <string name="data_export_saving_progress">Writing: %1$s / %2$s (%3$d%%)</string>
+    <string name="data_export_ready_title">Archive ready</string>
+    <string name="data_export_ready_message">Generated %1$s (%2$s). Choose where to save it.</string>
+    <string name="data_export_choose_location">Choose location</string>
+    <string name="data_export_discard">Discard</string>
+    <string name="data_export_markdown_title">Export as Markdown</string>
+    <string
+        name="data_export_markdown_desc"
+    >Generate an md file with YAML front matter for each item and package into a zip</string>
+    <string name="data_exporting_markdown">Packing Markdown archive…</string>
+    <string
+        name="data_export_markdown_success_title"
+    >Markdown export complete</string>
+    <string
+        name="data_export_markdown_success_message"
+    >Exported %1$d Markdown files (%2$d total, %3$d failed).</string>
+    <string name="data_export_delta_title">Export incremental backup</string>
+    <string name="data_export_delta_desc">Separate from automatic backups. The first export and new or unrecognized folders get a full backup.</string>
+    <string name="data_exporting_archive">Exporting incremental backup…</string>
+    <string
+        name="data_export_delta_success_title"
+    >Incremental backup complete</string>
+    <string name="data_export_delta_success_message">Saved %1$d records and %2$d snapshots. Skipped %3$d unchanged records. Restore the full backup followed by every incremental archive in order.</string>
+    <string name="data_auto_backup_title">Auto-backup on launch</string>
+    <string name="data_auto_backup_desc">Checks at startup every 24 hours. Starts with a full backup, then saves changes.</string>
+    <string name="data_import_title">Import database</string>
+    <string
+        name="data_import_desc"
+    >Import from a backup zip file</string>
+    <string name="data_importing">Importing and merging…</string>
+    <string name="data_import_reading_progress">Reading: %1$s / %2$s (%3$d%%)</string>
+    <string name="data_include_raw_title">Include pending raw payloads</string>
+    <string
+        name="data_include_raw_desc"
+    >Export unparsed raw network responses</string>
+    <string name="data_export_success_title">Export complete</string>
+    <string
+        name="data_export_success_message"
+    >Exported %1$d records and %2$d history snapshots (%3$d raw payloads).</string>
+    <string name="data_import_success_title">Import complete</string>
+    <string
+        name="data_import_success_message"
+    >Records: %1$d added, %2$d merged, %3$d unchanged\nSnapshots: %4$d added, %5$d skipped</string>
+    <string
+        name="data_import_raw_summary"
+    >\nRaw payloads: %1$d added, %2$d skipped</string>
+    <string name="data_operation_failed_title">Operation failed</string>
+    <string
+        name="data_error_invalid_archive"
+    >The selected file is not a valid Index Record backup archive.</string>
+    <string
+        name="data_error_unsupported_version"
+    >This backup version is not supported by the current app.</string>
+    <string
+        name="data_error_corrupt_data"
+    >Backup data validation failed; no changes were applied.</string>
+    <string name="data_error_io">File operation failed: %1$s</string>
+    <string name="data_clear_failed_title">Clear failed raw data</string>
+    <string name="data_clear_failed_desc">%1$d items. Saved records and history snapshots will not be affected.</string>
+    <string name="data_clear_failed_empty">No failed raw data</string>
+    <string name="data_clear_failed_confirm_title">Clear failed raw data?</string>
+    <string name="data_clear_failed_confirm_message">Delete %1$d unparsed or failed raw items? Saved records and history snapshots will not be affected.</string>
+    <string name="data_clear_failed_success_title">Cleared</string>
+    <string name="data_clear_failed_success_message">Deleted %1$d failed raw items.</string>
+    <string name="data_clear_title">Clear all data</string>
+    <string
+        name="data_clear_desc"
+    >Permanently delete all local records, snapshots, and pending cache. This cannot be undone.</string>
+    <string name="data_clearing">Clearing data…</string>
+    <string name="data_clear_confirm_title">Clear all local data?</string>
+    <string
+        name="data_clear_confirm_message"
+    >This will permanently delete all %1$d local records, %2$d history snapshots, and pending cache. This action cannot be undone. App settings will be kept. Consider exporting a backup first.</string>
+    <string
+        name="data_clear_confirm_message_generic"
+    >This will permanently delete all local records, history snapshots, and pending cache. This action cannot be undone. App settings will be kept. Consider exporting a backup first.</string>
+    <string name="data_clear_confirm_action">Delete everything</string>
+    <string name="data_clear_success_title">Data cleared</string>
+    <string
+        name="data_clear_success_message"
+    >Deleted %1$d records, %2$d history snapshots, and %3$d raw payloads.</string>
+
+    <!-- About -->
+    <string name="settings_section_about">About</string>
+    <string
+        name="settings_section_about_desc"
+    >Version, repository, and licenses</string>
+    <string name="about_app_name">Index Record</string>
+    <string name="about_version_format">Version %1$s (%2$d)</string>
+    <string
+        name="about_tagline"
+    >103,000 grimoires, all memorized in your mind</string>
+    <string name="about_github">GitHub Repository</string>
+    <string
+        name="about_github_url"
+    >https://github.com/zimya/index_record</string>
+    <string name="about_telegram">Telegram Group</string>
+    <string name="about_telegram_url">https://t.me/index_record_group</string>
+    <string name="about_licenses">Open Source Licenses</string>
+    <string
+        name="about_licenses_desc"
+    >Third-party open-source libraries and notices</string>
+    <string name="about_licenses_dialog_title">Open Source Licenses</string>
+    <string name="about_app_license_title">App License</string>
+    <string
+        name="about_app_license_desc"
+    >GNU General Public License v3.0 (GPL-3.0)</string>
+    <string
+        name="about_third_party_licenses_title"
+    >Third-party Libraries</string>
+    <string name="about_index_image_desc">Index Librorum Prohibitorum</string>
+    <string name="about_link_copied">Link copied to clipboard</string>
+    <string name="settings_section_diagnostics">Capture diagnostics</string>
+    <string name="settings_section_diagnostics_desc">Funnel counts and per-platform health</string>
+    <string name="diagnostics_intro">Only counts and outcomes are stored here, never post content. URLs lose their query strings and numeric IDs before being written, so the exported bundle can be shared as-is.</string>
+    <string name="diagnostics_funnel_title">Capture funnel</string>
+    <string name="diagnostics_stage_hit">Target requests hit</string>
+    <string name="diagnostics_stage_enqueued">Queued by hook</string>
+    <string name="diagnostics_stage_received">Received by app</string>
+    <string name="diagnostics_stage_parsed">Parsed with records</string>
+    <string name="diagnostics_stage_written">Records written</string>
+    <string name="diagnostics_loss_hint">%1$d hit but not queued · %2$d queued but not received · %3$d not parsed yet</string>
+    <string name="diagnostics_platforms_title">Platform health</string>
+    <string name="diagnostics_platforms_empty">No captures recorded yet. Browse a host app for a while, then refresh.</string>
+    <string name="diagnostics_last_success">Last success %1$s</string>
+    <string name="diagnostics_host_version">Host %1$s</string>
+    <string name="diagnostics_state_ok">Healthy</string>
+    <string name="diagnostics_state_never">Never captured</string>
+    <string name="diagnostics_state_failing">Repeatedly failing</string>
+    <string name="diagnostics_state_empty">Parsing to nothing</string>
+    <string name="diagnostics_state_version">Needs update after host upgrade</string>
+    <string name="diagnostics_state_stale">No success for a long time</string>
+    <string name="diagnostics_export_title">Export diagnostics</string>
+    <string name="diagnostics_export_desc">Builds a zip (report + journal tail). URLs are already redacted, so it can be sent to the author directly.</string>
+    <string name="diagnostics_exported">Diagnostics exported</string>
+    <string name="diagnostics_export_failed">Export failed: %1$s</string>
+    <string name="diagnostics_clear_title">Clear diagnostics journal</string>
+    <string name="diagnostics_clear_desc">Deletes only the diagnostics journal; saved records are untouched</string>
+    <string name="diagnostics_journal_size">Diagnostics journal %1$s</string>
+    <string name="diagnostics_enabled_title">Record capture journal</string>
+    <string name="diagnostics_enabled_desc">When off, no new events are written; existing entries are kept</string>
+    <string name="data_auto_folder">Automatic backup folder</string>
+    <string name="data_auto_default">App storage</string>
+    <string name="data_auto_reset">Use app storage</string>
+    <string name="data_folder_failed">Backup incomplete. Check folder access and free space.</string>
+    <string name="data_baseline_success">Full backup saved</string>
+    <string name="data_baseline_summary">Saved %1$d records and %2$d snapshots. Keep this file with all subsequent incremental archives.</string>
+</resources>

@@ -1,0 +1,51 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+*.apk
+/raw_apks
+/gradle-8.4
+/gradle/caches/
+/gradle/daemon/
+/gradle/native/
+/gradle/worker/
+
+# gradle-wrapper 需要提交
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Build artifacts
+pages-dist/
+release-assets/
+.gradle/
+*.zip
+
+.kotlin/
+.DS_Store
+
+# Private device backups and one-off maintenance artifacts
+.local/
+/backups/
+/release/
+
+*.dylib
+/research/rednote/static_security
+/research/douban/crack
+/.idea/
+.project
+.classpath
+.settings/
+local.properties
+gradle/gradle-daemon-jvm.properties
+release.jks
+
+app/objectbox-jni-windows-x64.dll
+
+# Android NDK / CMake intermediate build outputs
+app/.cxx/

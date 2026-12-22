@@ -1,0 +1,23 @@
+<resources>
+    <string-array name="xposed_scope">
+        <item>com.zhihu.android</item>
+        <item>com.douban.frodo</item>
+        <item>com.twitter.android</item>
+        <item>com.instagram.barcelona</item>
+        <item>com.reddit.frontpage</item>
+        <item>com.baidu.tieba</item>
+        <item>com.sina.weibo</item>
+        <item>com.weico.international</item>
+        <item>com.coolapk.market</item>
+        <item>com.hupu.games</item>
+        <item>com.max.xiaoheihe</item>
+        <item>xyz.blueskyweb.app</item>
+        <item>gov.pianzong.androidnga</item>
+        <item>com.github.zly2006.zhplus</item>
+        <item>com.github.zly2006.zhplus.lite</item>
+        <item>com.huanchengfly.tieba.post</item>
+        <item>com.netease.cloudmusic</item>
+        <item>com.xingin.xhs</item>
+        <item>me.ykrank.s1next</item>
+    </string-array>
+</resources>
