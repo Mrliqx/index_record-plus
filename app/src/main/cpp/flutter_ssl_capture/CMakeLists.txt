@@ -31,4 +31,8 @@ target_compile_options(flutter_ssl_capture PRIVATE
     -Wno-unused-parameter
 )
 
-target_link_options(flutter_ssl_capture PRIVATE -Wl,--exclude-libs,ALL)
+target_link_options(flutter_ssl_capture PRIVATE
+    -Wl,--exclude-libs,ALL
+    # 16 KB 页大小设备（Android 15+）要求 ELF LOAD 段按 16 KB 对齐。
+    -Wl,-z,max-page-size=16384
+)
