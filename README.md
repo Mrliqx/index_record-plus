@@ -13,9 +13,8 @@
 
 小茵记录是一个基于 LSPosed 的 Android 归档工具。模块在手机上保存所选应用已经加载的帖子、回答和评论，客户端提供离线阅读、全文检索和图片文字识别。知乎回答支持导出为 HTML、PDF 或 Markdown，小红书图文笔记可以导出为带横向图集的单文件 HTML。
 
-本分支基于 [zimya/index_record](https://github.com/zimya/index_record)，增加了小红书和 Stage1st 适配、知乎回答分享、息屏索引和 HyperOS 离线队列补传。另附一套可选的 [NAS 服务](nas-companion/README.md)，用 Docker Compose 部署，提供原图归档、远程检索和 Web 阅览室。手机端可以独立使用。
+本分支基于 [zimya/index_record](https://github.com/pixelbrook-lab/index_record/releases)，增加了PiliPlus、TiebaFrosted适配。
 
-**[下载 Android 安装包](https://github.com/pixelbrook-lab/index_record/releases/latest)** · [NAS 1.3.0 部署包](https://github.com/pixelbrook-lab/index_record/releases/tag/nas-v1.3.0) · [支持的平台](#支持的平台) · [构建与测试](#构建与测试)
 
 ## 安装 Android 模块
 
